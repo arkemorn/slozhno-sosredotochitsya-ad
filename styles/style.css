@@ -1,247 +1,247 @@
-.page {
-  color: var(--text-color);
-  font-family: var(--font-family);
-  font-size: 18px;
-  line-height: 1.3;
-  background: var(--page-background) var(--background-image) center / cover
-    fixed;
-}
+.page { /* стили для page. */
+  color: var(--text-color); /* задаёт цвет текста или декоративного контура. */
+  font-family: var(--font-family); /* выбирает шрифт страницы. */
+  font-size: 18px; /* задаёт размер текста. */
+  line-height: 1.3; /* задаёт высоту строки. */
+  background: var(--page-background) var(--background-image) center / cover /* цвет, изображение по центру и масштаб «покрыть весь блок» */
+    fixed; /* оставляет фон неподвижным при прокрутке */
+} /* завершает .page. */
 
-.decorated-zone {
-  position: relative;
-}
+.decorated-zone { /* стили для decorated zone. */
+  position: relative; /* создаёт контекст позиционирования или задаёт положение элемента. */
+} /* завершает .decorated-zone. */
 .decorated-zone::before,
-.decorated-zone::after {
-  content: "";
-  position: absolute;
-  inline-size: 25px;
-  block-size: 25px;
-  color: var(--menu-color);
-}
-.decorated-zone::before {
-  inset-block-start: var(--page-padding);
-  inset-inline-end: var(--page-padding);
-  border-block-start: 1px solid;
-  border-inline-end: 1px solid;
-}
-.decorated-zone::after {
-  inset-block-end: var(--page-padding);
-  inset-inline-start: var(--page-padding);
-  border-block-end: 1px solid;
-  border-inline-start: 1px solid;
-}
-.header {
-  display: grid;
-  grid-template-rows: 1fr min-content 1fr;
-  padding: var(--page-padding);
-  block-size: 100vh;
-  min-block-size: 668px;
-}
-.header__rec {
-  position: absolute;
-  inset-block-start: var(--page-padding);
-  inset-inline-end: calc(var(--page-padding) + 9px);
-  display: var(--rec-display);
-  align-items: center;
-  gap: 10px;
-  color: var(--accent-color);
-}
-.header__rec::after {
-  content: "";
-  inline-size: 9px;
-  block-size: 9px;
-  border-radius: 50%;
-  background-color: currentColor;
-  box-shadow: 0 0 4px 2px currentColor;
-}
-.header__theme-menu {
-  justify-self: end;
-  align-self: center;
-  color: var(--menu-color);
-}
-.header__theme-menu-list {
-  display: grid;
-  gap: 10px;
-}
-.header__theme-menu-button {
-  display: block;
-  padding: 3px 13px;
-  border: 1px solid transparent;
-  line-height: 18px;
-  text-transform: lowercase;
-  background: transparent;
-  cursor: pointer;
-}
-.header__theme-menu-button:hover {
-  border-color: var(--button-hover-color);
-}
-.header__theme-menu-button:focus {
-  outline: none;
-}
-.header__theme-menu-button:focus-visible {
-  border-block-end-color: currentColor;
-}
-.header__theme-menu-button_active {
-  border-color: currentColor;
-  pointer-events: none;
-}
+.decorated-zone::after { /* позиционирует нижний левый уголок относительно шапки или подвала. */
+  content: ""; /* создаёт декоративный псевдоэлемент. */
+  position: absolute; /* создаёт контекст позиционирования или задаёт положение элемента. */
+  inline-size: 25px; /* задаёт ширину элемента по горизонтали. */
+  block-size: 25px; /* задаёт высоту элемента. */
+  color: var(--menu-color); /* задаёт цвет текста или декоративного контура. */
+} /* завершает общий набор стилей двух уголков. */
+.decorated-zone::before { /* располагает верхний правый уголок. */
+  inset-block-start: var(--page-padding); /* задаёт отступ от верхнего края. */
+  inset-inline-end: var(--page-padding); /* задаёт отступ от правого края. */
+  border-block-start: 1px solid; /* рисует верхнюю сторону рамки. */
+  border-inline-end: 1px solid; /* рисует правую сторону рамки. */
+} /* завершает .decorated-zone::before. */
+.decorated-zone::after { /* позиционирует нижний левый уголок относительно шапки или подвала. */
+  inset-block-end: var(--page-padding); /* задаёт отступ от нижнего края. */
+  inset-inline-start: var(--page-padding); /* задаёт отступ от левого края. */
+  border-block-end: 1px solid; /* рисует нижнюю сторону рамки. */
+  border-inline-start: 1px solid; /* рисует левую сторону рамки. */
+} /* завершает .decorated-zone::after. */
+.header { /* задаёт сетку и высоту верхней заставки. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  grid-template-rows: 1fr min-content 1fr; /* делит заставку на три ряда для равномерного распределения содержимого. */
+  padding: var(--page-padding); /* задаёт внутренние отступы. */
+  block-size: 100vh; /* задаёт высоту элемента. */
+  min-block-size: 668px; /* задаёт минимальную высоту блока. */
+} /* завершает .header. */
+.header__rec { /* позиционирует декоративную метку REC. */
+  position: absolute; /* создаёт контекст позиционирования или задаёт положение элемента. */
+  inset-block-start: var(--page-padding); /* задаёт отступ от верхнего края. */
+  inset-inline-end: calc(var(--page-padding) + 9px); /* задаёт отступ от правого края. */
+  display: var(--rec-display); /* выбирает модель раскладки элемента. */
+  align-items: center; /* выравнивает элементы по поперечной оси. */
+  gap: 10px; /* задаёт расстояние между элементами сетки. */
+  color: var(--accent-color); /* задаёт цвет текста или декоративного контура. */
+} /* завершает .header__rec. */
+.header__rec::after { /* создаёт светящуюся точку рядом с REC. */
+  content: ""; /* создаёт декоративный псевдоэлемент. */
+  inline-size: 9px; /* задаёт ширину элемента по горизонтали. */
+  block-size: 9px; /* задаёт высоту элемента. */
+  border-radius: 50%; /* делает точку круглой. */
+  background-color: currentColor; /* задаёт декоративный фон. */
+  box-shadow: 0 0 4px 2px currentColor; /* добавляет свечение. */
+} /* завершает .header__rec::after. */
+.header__theme-menu { /* выравнивает меню темы у правого края в мобильной раскладке. */
+  justify-self: end; /* выравнивает элемент по горизонтали внутри ячейки. */
+  align-self: center; /* выравнивает элемент по вертикали внутри ячейки. */
+  color: var(--menu-color); /* задаёт цвет текста или декоративного контура. */
+} /* завершает .header__theme-menu. */
+.header__theme-menu-list { /* раскладывает кнопки темы вертикально с промежутками. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  gap: 10px; /* задаёт расстояние между элементами сетки. */
+} /* завершает .header__theme-menu-list. */
+.header__theme-menu-button { /* задаёт базовый вид и доступность кнопки темы. */
+  display: block; /* выбирает модель раскладки элемента. */
+  padding: 3px 13px; /* задаёт внутренние отступы. */
+  border: 1px solid transparent; /* задаёт рамку кнопки. */
+  line-height: 18px; /* задаёт высоту строки. */
+  text-transform: lowercase; /* преобразует буквы текста в нижний регистр. */
+  background: transparent; /* делает фон кнопки прозрачным. */
+  cursor: pointer; /* показывает курсор кнопки. */
+} /* завершает .header__theme-menu-button. */
+.header__theme-menu-button:hover { /* подсвечивает кнопку при наведении мыши. */
+  border-color: var(--button-hover-color); /* задаёт цвет рамки при наведении или выборе. */
+} /* завершает .header__theme-menu-button:hover. */
+.header__theme-menu-button:focus { /* убирает стандартный контур только для замены видимой индикацией. */
+  outline: none; /* управляет стандартным контуром фокуса. */
+} /* завершает .header__theme-menu-button:focus. */
+.header__theme-menu-button:focus-visible { /* показывает клавиатурный фокус нижней границей. */
+  border-block-end-color: currentColor; /* задаёт цвет нижней границы фокуса. */
+} /* завершает .header__theme-menu-button:focus-visible. */
+.header__theme-menu-button_active { /* выделяет текущую тему и отключает её повторный выбор. */
+  border-color: currentColor; /* задаёт цвет рамки при наведении или выборе. */
+  pointer-events: none; /* отключает повторное нажатие на выбранную тему. */
+} /* завершает .header__theme-menu-button_active. */
 .header__title,
-.footer__title {
-  color: var(--heading-color);
-  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
-  font-weight: 700;
-  line-height: 0.83;
-}
-.header__title {
-  text-shadow: 4px 4px 0 var(--accent-color);
-}
-.header__description {
-  align-self: center;
-  font-weight: 700;
-}
-.title-decor {
-  color: var(--decor-text-color);
-  background-color: var(--accent-color);
-}
-.main {
-  display: grid;
-  gap: 50px;
-  padding: 40px var(--page-padding);
-}
+.footer__title { /* задаёт единый размер и начертание крупным заголовкам. */
+  color: var(--heading-color); /* задаёт цвет текста или декоративного контура. */
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem); /* задаёт размер текста. */
+  font-weight: 700; /* задаёт жирность шрифта. */
+  line-height: 0.83; /* задаёт высоту строки. */
+} /* завершает .footer__title. */
+.header__title { /* добавляет цветную тень главному заголовку шапки. */
+  text-shadow: 4px 4px 0 var(--accent-color); /* добавляет цветную тень тексту. */
+} /* завершает .header__title. */
+.header__description { /* выравнивает описание по вертикали и выделяет его жирным шрифтом. */
+  align-self: center; /* выравнивает элемент по вертикали внутри ячейки. */
+  font-weight: 700; /* задаёт жирность шрифта. */
+} /* завершает .header__description. */
+.title-decor { /* задаёт общий контрастный фон для декоративных заголовков. */
+  color: var(--decor-text-color); /* задаёт цвет текста или декоративного контура. */
+  background-color: var(--accent-color); /* задаёт декоративный фон. */
+} /* завершает .title-decor. */
+.main { /* раскладывает разделы основного содержимого с общими отступами. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  gap: 50px; /* задаёт расстояние между элементами сетки. */
+  padding: 40px var(--page-padding); /* задаёт внутренние отступы. */
+} /* завершает .main. */
 .section,
-.section__content {
-  display: grid;
-  gap: 20px;
-  align-content: start;
-}
+.section__content { /* превращает раздел и контейнер карточек в сетки с одинаковым шагом. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  gap: 20px; /* задаёт расстояние между элементами сетки. */
+  align-content: start; /* задаёт значение свойства align-content. */
+} /* завершает .section__content. */
 .section__title,
 .card__title,
-.gallery__title {
-  font-size: inherit;
-  font-weight: 700;
-}
-.section__title {
-  color: var(--section-heading-color);
-}
-.card__title_advice {
-  font-weight: 400;
-}
-.card__text {
-  margin-block-start: 10px;
-}
-.text-link {
-  text-decoration: none;
-  text-shadow: 2px 2px 0 var(--accent-color);
-}
-.text-link:hover {
-  border-block-end: 1px solid currentColor;
-}
-.text-link:focus {
-  outline: none;
-}
-.text-link:focus-visible {
-  outline: 1px solid currentColor;
-}
+.gallery__title { /* задаёт одинаковые размер и начертание заголовкам разделов, карточек и галереи. */
+  font-size: inherit; /* задаёт размер текста. */
+  font-weight: 700; /* задаёт жирность шрифта. */
+} /* завершает .gallery__title. */
+.section__title { /* задаёт цвет заголовку тематического раздела. */
+  color: var(--section-heading-color); /* задаёт цвет текста или декоративного контура. */
+} /* завершает .section__title. */
+.card__title_advice { /* делает заголовки советов менее жирными. */
+  font-weight: 400; /* задаёт жирность шрифта. */
+} /* завершает .card__title_advice. */
+.card__text { /* отделяет текст карточки от её заголовка. */
+  margin-block-start: 10px; /* задаёт отступ сверху по вертикальной оси. */
+} /* завершает .card__text. */
+.text-link { /* оформляет ссылку в тексте и подчёркивает её тенью. */
+  text-decoration: none; /* убирает стандартное подчёркивание ссылки. */
+  text-shadow: 2px 2px 0 var(--accent-color); /* добавляет цветную тень тексту. */
+} /* завершает .text-link. */
+.text-link:hover { /* подчёркивает ссылку при наведении. */
+  border-block-end: 1px solid currentColor; /* рисует нижнюю сторону рамки. */
+} /* завершает .text-link:hover. */
+.text-link:focus { /* заменяет стандартный контур ссылки доступным индикатором. */
+  outline: none; /* управляет стандартным контуром фокуса. */
+} /* завершает .text-link:focus. */
+.text-link:focus-visible { /* показывает рамку ссылки при навигации клавиатурой. */
+  outline: 1px solid currentColor; /* управляет стандартным контуром фокуса. */
+} /* завершает .text-link:focus-visible. */
 .gallery,
-.gallery__images {
-  display: grid;
-  gap: 10px;
-}
-.gallery__image {
-  display: block;
-  inline-size: 100%;
-}
-.footer {
-  display: grid;
-  place-items: center;
-  padding: var(--page-padding);
-  block-size: 100vh;
-  min-block-size: 668px;
-}
-.footer__title {
-  text-shadow: 2px 2px 0 var(--accent-color);
-}
+.gallery__images { /* на планшете включает трёхколоночную мозаику. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  gap: 10px; /* задаёт расстояние между элементами сетки. */
+} /* завершает .gallery__images. */
+.gallery__image { /* вписывает изображения в ячейки сетки. */
+  display: block; /* выбирает модель раскладки элемента. */
+  inline-size: 100%; /* задаёт ширину элемента по горизонтали. */
+} /* завершает .gallery__image. */
+.footer { /* центрирует содержимое нижней заставки на весь экран. */
+  display: grid; /* выбирает модель раскладки элемента. */
+  place-items: center; /* центрирует содержимое по обеим осям. */
+  padding: var(--page-padding); /* задаёт внутренние отступы. */
+  block-size: 100vh; /* задаёт высоту элемента. */
+  min-block-size: 668px; /* задаёт минимальную высоту блока. */
+} /* завершает .footer. */
+.footer__title { /* задаёт единый размер и начертание крупным заголовкам. */
+  text-shadow: 2px 2px 0 var(--accent-color); /* добавляет цветную тень тексту. */
+} /* завершает .footer__title. */
 
-@media (width >= 768px) {
-  :root {
-    --page-padding: 20px;
-  }
+@media (width >= 768px) { /* правила для экранов шириной от 768 пикселей. */
+  :root { /* задаёт переменные для основной тёмной темы и общие значения. */
+    --page-padding: 20px; /* внутренний отступ страницы. */
+  } /* завершает :root. */
   .header,
-  .footer {
-    min-block-size: 768px;
-  }
+  .footer { /* центрирует содержимое нижней заставки на весь экран. */
+    min-block-size: 768px; /* задаёт минимальную высоту блока. */
+  } /* завершает .footer. */
   .header__title,
-  .footer__title {
-    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
-  }
-  .header__title {
-    margin-inline-start: -20px;
-  }
-  .header__description {
-    justify-self: end;
-    inline-size: 50%;
-  }
-  .main {
-    gap: 80px;
-    padding-block: 60px;
-  }
-  .section {
-    grid-template-columns: 1fr 2fr;
-  }
-  .section__content {
-    grid-column: 2 / -1;
-  }
-  .section_factors .section__content {
-    grid-column: 1 / -1;
-  }
+  .footer__title { /* задаёт единый размер и начертание крупным заголовкам. */
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem); /* задаёт размер текста. */
+  } /* завершает .footer__title. */
+  .header__title { /* сдвигает заголовок влево, чтобы он совпал с композицией макета. */
+    margin-inline-start: -20px; /* задаёт значение свойства margin-inline-start. */
+  } /* завершает .header__title. */
+  .header__description { /* выравнивает описание по вертикали и выделяет его жирным шрифтом. */
+    justify-self: end; /* выравнивает элемент по горизонтали внутри ячейки. */
+    inline-size: 50%; /* задаёт ширину элемента по горизонтали. */
+  } /* завершает .header__description. */
+  .main { /* раскладывает разделы основного содержимого с общими отступами. */
+    gap: 80px; /* задаёт расстояние между элементами сетки. */
+    padding-block: 60px; /* задаёт значение свойства padding-block. */
+  } /* завершает .main. */
+  .section { /* на планшете ставит заголовок раздела рядом с его содержимым. */
+    grid-template-columns: 1fr 2fr; /* задаёт число колонок сетки. */
+  } /* завершает .section. */
+  .section__content { /* выравнивает карточки раздела по сетке. */
+    grid-column: 2 / -1; /* размещает элемент в колонках сетки. */
+  } /* завершает .section__content. */
+  .section_factors .section__content { /* на широком экране размещает три карточки факторов колонками. */
+    grid-column: 1 / -1; /* размещает элемент в колонках сетки. */
+  } /* завершает .section_factors .section__content. */
   .gallery,
-  .gallery__images {
-    gap: 20px;
-  }
-  .gallery__images {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .gallery__image {
-    block-size: 100%;
-    min-block-size: 0;
-    object-fit: cover;
-  }
-  .gallery__image_sunset {
-    grid-column: 1 / 3;
-    aspect-ratio: 5 / 2;
-  }
-  .gallery__image_ice-cream {
-    grid-column: 3;
-    grid-row: 1 / 3;
-  }
-  .gallery__image_tape {
-    grid-column: 1;
-    grid-row: 2 / 4;
-  }
-  .gallery__image_books {
-    grid-column: 2;
-    grid-row: 2;
-    aspect-ratio: 1;
-  }
-  .gallery__image_street {
-    grid-column: 2 / 4;
-    grid-row: 3;
-    aspect-ratio: 3 / 2;
-  }
-}
+  .gallery__images { /* на планшете включает трёхколоночную мозаику. */
+    gap: 20px; /* задаёт расстояние между элементами сетки. */
+  } /* завершает .gallery__images. */
+  .gallery__images { /* на планшете включает трёхколоночную мозаику. */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* задаёт число колонок сетки. */
+  } /* завершает .gallery__images. */
+  .gallery__image { /* вписывает изображения в ячейки сетки. */
+    block-size: 100%; /* задаёт высоту элемента. */
+    min-block-size: 0; /* задаёт минимальную высоту блока. */
+    object-fit: cover; /* обрезает изображение с сохранением пропорций. */
+  } /* завершает .gallery__image. */
+  .gallery__image_sunset { /* растягивает закат на две колонки и задаёт его пропорции. */
+    grid-column: 1 / 3; /* размещает элемент в колонках сетки. */
+    aspect-ratio: 5 / 2; /* сохраняет пропорции изображения. */
+  } /* завершает .gallery__image_sunset. */
+  .gallery__image_ice-cream { /* растягивает изображение мороженого на две строки. */
+    grid-column: 3; /* размещает элемент в колонках сетки. */
+    grid-row: 1 / 3; /* размещает элемент в рядах сетки. */
+  } /* завершает .gallery__image_ice-cream. */
+  .gallery__image_tape { /* растягивает кассету на две строки. */
+    grid-column: 1; /* размещает элемент в колонках сетки. */
+    grid-row: 2 / 4; /* размещает элемент в рядах сетки. */
+  } /* завершает .gallery__image_tape. */
+  .gallery__image_books { /* задаёт квадратную ячейку изображению книг. */
+    grid-column: 2; /* размещает элемент в колонках сетки. */
+    grid-row: 2; /* размещает элемент в рядах сетки. */
+    aspect-ratio: 1; /* сохраняет пропорции изображения. */
+  } /* завершает .gallery__image_books. */
+  .gallery__image_street { /* растягивает уличный кадр на две колонки. */
+    grid-column: 2 / 4; /* размещает элемент в колонках сетки. */
+    grid-row: 3; /* размещает элемент в рядах сетки. */
+    aspect-ratio: 3 / 2; /* сохраняет пропорции изображения. */
+  } /* завершает .gallery__image_street. */
+} /* завершает медиазапрос. */
 
-@media (width >= 1024px) {
-  .section {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .header__theme-menu {
-    justify-self: center;
-    align-self: start;
-  }
-  .header__theme-menu-list {
-    grid-auto-flow: column;
-  }
-  .section_factors .section__content {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
+@media (width >= 1024px) { /* правила для экранов шириной от 1024 пикселей. */
+  .section { /* на планшете ставит заголовок раздела рядом с его содержимым. */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* задаёт число колонок сетки. */
+  } /* завершает .section. */
+  .header__theme-menu { /* размещает меню темы по центру верхней части десктопной шапки. */
+    justify-self: center; /* выравнивает элемент по горизонтали внутри ячейки. */
+    align-self: start; /* выравнивает элемент по вертикали внутри ячейки. */
+  } /* завершает .header__theme-menu. */
+  .header__theme-menu-list { /* ставит кнопки выбора темы горизонтально. */
+    grid-auto-flow: column; /* задаёт значение свойства grid-auto-flow. */
+  } /* завершает .header__theme-menu-list. */
+  .section_factors .section__content { /* на широком экране размещает три карточки факторов колонками. */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* задаёт число колонок сетки. */
+  } /* завершает .section_factors .section__content. */
+} /* завершает медиазапрос. */

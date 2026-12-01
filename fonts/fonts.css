@@ -1,13 +1,14 @@
-@font-face {
-  font-family: 'IBM Plex mono';
-  src: url(./IBMPlexMono-Regular.woff) format('woff');
-  font-weight: normal;
-  font-display: swap;
-}
+/* Подключает локальные начертания IBM Plex Mono без запроса к внешнему серверу. */
+@font-face { /* описывает обычное начертание шрифта для браузера */
+  font-family: 'IBM Plex mono'; /* задаёт имя, которое используется в CSS */
+  src: url(./IBMPlexMono-Regular.woff) format('woff'); /* загружает файл обычного начертания */
+  font-weight: normal; /* сообщает браузеру, что это обычная толщина шрифта */
+  font-display: swap; /* сначала показывает запасной шрифт, затем подменяет его */
+} /* завершает описание обычного начертания */
 
-@font-face {
-  font-family: 'IBM Plex mono';
-  src: url(./IBMPlexMono-Bold.woff) format('woff');
-  font-weight: bold;
-  font-display: swap;
-}
+@font-face { /* описывает жирное начертание того же семейства */
+  font-family: 'IBM Plex mono'; /* использует то же имя семейства для выбора веса */
+  src: url(./IBMPlexMono-Bold.woff) format('woff'); /* загружает файл жирного начертания */
+  font-weight: bold; /* связывает этот файл с запросом жирного текста */
+  font-display: swap; /* уменьшает задержку отображения текста */
+} /* завершает описание жирного начертания */

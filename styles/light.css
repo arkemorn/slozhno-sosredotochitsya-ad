@@ -1,27 +1,27 @@
-:root.theme-light {
-  --page-background: #fff1f7;
-  --background-image: url("../images/cover-image-light.png");
-  --text-color: #353430;
-  --accent-color: #ff8dcb;
-  --heading-color: #ffc2e6;
-  --section-heading-color: #353430;
-  --decor-text-color: #353430;
-  --menu-color: #353430;
-  --button-hover-color: rgb(50 49 45 / 0.4);
-  --rec-display: none;
-}
+:root.theme-light { /* устанавливает палитру при принудительно выбранной светлой теме. */
+  --page-background: #fff1f7; /* цвет фона страницы. */
+  --background-image: url("../images/cover-image-light.png"); /* фоновое изображение текущей темы. */
+  --text-color: #353430; /* цвет основного текста. */
+  --accent-color: #ff8dcb; /* цвет акцента и декоративных заливок. */
+  --heading-color: #ffc2e6; /* цвет крупных заголовков. */
+  --section-heading-color: #353430; /* цвет заголовков разделов. */
+  --decor-text-color: #353430; /* цвет текста на акцентной заливке. */
+  --menu-color: #353430; /* цвет переключателя темы и уголков. */
+  --button-hover-color: rgb(50 49 45 / 0.4); /* полупрозрачный цвет рамки при наведении. */
+  --rec-display: none; /* видимость метки REC. */
+} /* завершает :root.theme-light. */
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --page-background: #fff1f7;
-    --background-image: url("../images/cover-image-light.png");
-    --text-color: #353430;
-    --accent-color: #ff8dcb;
-    --heading-color: #ffc2e6;
-    --section-heading-color: #353430;
-    --decor-text-color: #353430;
-    --menu-color: #353430;
-    --button-hover-color: rgb(50 49 45 / 0.4);
-    --rec-display: none;
-  }
-}
+@media (prefers-color-scheme: light) { /* переменные для автоматической светлой темы по настройкам системы. */
+  :root { /* задаёт переменные для основной тёмной темы и общие значения. */
+    --page-background: #fff1f7; /* цвет фона страницы. */
+    --background-image: url("../images/cover-image-light.png"); /* фоновое изображение текущей темы. */
+    --text-color: #353430; /* цвет основного текста. */
+    --accent-color: #ff8dcb; /* цвет акцента и декоративных заливок. */
+    --heading-color: #ffc2e6; /* цвет крупных заголовков. */
+    --section-heading-color: #353430; /* цвет заголовков разделов. */
+    --decor-text-color: #353430; /* цвет текста на акцентной заливке. */
+    --menu-color: #353430; /* цвет переключателя темы и уголков. */
+    --button-hover-color: rgb(50 49 45 / 0.4); /* полупрозрачный цвет рамки при наведении. */
+    --rec-display: none; /* видимость метки REC. */
+  } /* завершает :root. */
+} /* завершает медиазапрос. */
